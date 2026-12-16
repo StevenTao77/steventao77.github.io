@@ -60,6 +60,18 @@
 /games/import-ad78ed11-1fb6-49c0-a35e-56049959adc3/Build/frogjump-web-br.wasm.unityweb
   Content-Type: application/octet-stream
 
+/games/sa9ty/Build/sa9ty-web2.data.unityweb
+  Content-Type: application/octet-stream
+
+/games/sa9ty/Build/sa9ty-web2.framework.js.unityweb
+  Content-Type: application/octet-stream
+
+/games/sa9ty/Build/sa9ty-web2.loader.js
+  Content-Type: application/javascript; charset=utf-8
+
+/games/sa9ty/Build/sa9ty-web2.wasm.unityweb
+  Content-Type: application/octet-stream
+
 /portfolio-bridge.js
   Content-Type: application/javascript; charset=utf-8
 
